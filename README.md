@@ -53,8 +53,8 @@ El modelo final es Naive Bayes (E5), seleccionado por su desempeño en validaci�
 2. Insertar al inicio una celda que descargue el repositorio para tener acceso a la carpeta `datos/`:
 
 ```python
-!git clone https://github.com/USUARIO/REPOSITORIO.git
-%cd REPOSITORIO
+!git clone https://github.com/FosterJPG/ia-proyecto-final-requisitos.git
+%cd ia-proyecto-final-requisitos
 ```
 
 3. Ejecutar todas las celdas (Entorno de ejecución → Ejecutar todas).
